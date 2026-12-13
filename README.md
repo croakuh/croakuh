@@ -1,36 +1,20 @@
-<h1 align="center"> Hello! I'm Liam.👋 </h1>
-
-<h3> Computer Science Student at the University of Kent. </h3>
-
-<p> software applications, reverse engineering game binaries, low-level programming, and whatever else seems interesting. </p>
-
-<p> tech for good enthusiast. currently revamping my portfolio website with react. </p>
-
-<p>
-  <a href="https://croakuh.com">Check Out My Website! (wip) </a> </p>
-
+### Hi, I'm Liam!
+#### Second-year BSc Computer Science at the University of Kent.
 
 -------
-🧠 **Leetcode Stats**
+#### Current Focuses
+`•` Revisiting and working through university course material. <br>
+`•` Creating small programs everyday to sharpen my memory of syntax and code structure. <br>
+`•` Working through my passion projects. <br>
 
+-------
+#### Current Projects
+| Name | About | Stack | Status | Todo |
+| :--- | :--- | :--- | :--- | :--- |
+| **NSMB+** | DS ROM hack rework | TinkeDSi, Python, ASM | **Shelved** | Review project structure |
+| **BuddyUp** | Mobile app for students | React *(prev. Vue.js)* | **Active** | Rebuild in React |
+| **Portfolio** | Personal dev portfolio | Vue.js, Node.js | **Active** | Publish site |
+
+-------
+#### Leetcode Stats
 [![Leetcode Stats](https://leetcard.jacoblin.cool/liamgh)](https://leetcode.com/liamgh)
-
--------
-
-📊 **VSCode Stats**
-<!--START_SECTION:waka-->
-
-```txt
-From: 08 March 2025 - To: 30 October 2026
-
-Total Time: 78 hrs 9 mins
-
-Python                             23 hrs                >>>>>>>------------------   29.38 %
-HTML                               13 hrs 35 mins        >>>>---------------------   17.35 %
-C#                                 10 hrs 39 mins        >>>----------------------   13.62 %
-JavaScript                         6 hrs 12 mins         >>-----------------------   07.93 %
-TypeScript                         6 hrs 10 mins         >>-----------------------   07.88 %
-CSS                                6 hrs 6 mins          >>-----------------------   07.81 %
-```
-
-<!--END_SECTION:waka-->
